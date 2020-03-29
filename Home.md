@@ -12,10 +12,10 @@
 5. Agar membuktikan bahwa installan-Nya sudah benar mari kita jalankan di cmd dengan cara ketikan ng-serve
 ![IMG-20200329-WA0014](https://user-images.githubusercontent.com/62325222/77840531-cddab000-71b2-11ea-98fe-fa5e96f1d9eb.jpg)
 
+![IMG-20200329-WA0013](https://user-images.githubusercontent.com/62325222/77840599-7c7ef080-71b3-11ea-8a7c-3ad1ddd965cd.jpg)
+
 6. Lalu kita buka chrome atau browser yang kamu miliki dan ketikan localhost:4200 
 ![20200329_115703](https://user-images.githubusercontent.com/62325222/77840702-85bc8d00-71b4-11ea-801f-609d3a610c15.jpg)
-
-![IMG-20200329-WA0013](https://user-images.githubusercontent.com/62325222/77840599-7c7ef080-71b3-11ea-8a7c-3ad1ddd965cd.jpg)
 
 7. Selesai.
 
