@@ -17,7 +17,8 @@
 ![IMG-20200329-WA0013](https://user-images.githubusercontent.com/62325222/77840599-7c7ef080-71b3-11ea-8a7c-3ad1ddd965cd.jpg)
 
 6. Lalu kita buka chrome atau browser yang kamu miliki dan ketikan localhost:4200 
-![20200329_122035](https://user-images.githubusercontent.com/62325222/77841026-c79b0280-71b7-11ea-80b5-f727c2d8d027.jpg)
+![20200329_124232](https://user-images.githubusercontent.com/62325222/77842381-93c1dc00-71bb-11ea-9832-8de96e8346a8.jpg)
+
 
 7. Selesai.
 
