@@ -7,8 +7,8 @@
 
 ![IMG-20200329-WA0012](https://user-images.githubusercontent.com/62325222/77840594-7852d300-71b3-11ea-8fe3-b32d3c798266.jpg)
 
-3. Setelah selesai kita akan membuat project angular dengan cara ng new ombewok
-4. Selanjutnya kita pindah folder dengan cara cd ombewok
+3. Setelah selesai kita akan membuat project angular dengan cara ng new
+4. Selanjutnya kita pindah folder dengan cara cd 
 5. Agar membuktikan bahwa installan-Nya sudah benar mari kita jalankan di cmd dengan cara ketikan ng-serve
 ![IMG-20200329-WA0014](https://user-images.githubusercontent.com/62325222/77840531-cddab000-71b2-11ea-98fe-fa5e96f1d9eb.jpg)
 
