@@ -1,6 +1,8 @@
 Langkah-Langkah Menginstal Angular:
 
 1. Buka cmd kalian atau kalau yang menggunakan linux atau mac gunakan terminal, bisa juga pake git bash, terserah kamu lah, tapi biar sama kayak om bewok gunakan cmd atau kepanjanganya disebut Command Prompt.
+![20200329_114027](https://user-images.githubusercontent.com/62325222/77840481-307f7c00-71b2-11ea-8c37-221528f7f072.jpg)
+
 2. Selanjutnya kamu ketikan npm install -g @angular/cli 
 3.Setelah selesai kita akan membuat project angular dengan cara ng new ombewok
 4. Selanjutnya kita pindah folder dengan cara cd ombewok
